@@ -46,7 +46,7 @@ jobs:
           echo "🏷 Classifiers:"
           echo "${{ steps.poetry.outputs.classifiers }}"
       - name: 🐍 Set up Python ${{ steps.poetry.outputs.python }}
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: ${{ steps.poetry.outputs.python }}
           cache: poetry
